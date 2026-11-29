@@ -1,8 +1,8 @@
 {
-    "version":  "0.8.9",
-    "publishedAt":  "2026-11-29T16:39:06+03:00",
-    "notes":  "Сохранение задачи не зависает",
-    "file":  "https://raw.githubusercontent.com/amaktraher/amg-crm-updates/main/releases/amg-crm-0.8.9.zip",
-    "sha256":  "db7f2726a2df3c27445e13e7e13cc450e053bcfe7cada2113886f5b68c0dfaf9",
-    "size":  815958
+    "version":  "0.9.0",
+    "publishedAt":  "2026-11-29T16:43:30+03:00",
+    "notes":  "Полномочия сотрудников: галочка на каждое действие",
+    "file":  "https://raw.githubusercontent.com/amaktraher/amg-crm-updates/main/releases/amg-crm-0.9.0.zip",
+    "sha256":  "d3147911e3ab2122cf018e579444888794586387e06cd196c4f054b33edf7120",
+    "size":  818218
 }
