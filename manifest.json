@@ -1,8 +1,8 @@
 {
     "version":  "0.9.3",
-    "publishedAt":  "2026-11-29T17:09:09+03:00",
-    "notes":  "Задачи: окно закрывается, кнопки работают",
+    "publishedAt":  "2026-11-29T17:09:32+03:00",
+    "notes":  "Задачи: окно закрывается",
     "file":  "https://raw.githubusercontent.com/amaktraher/amg-crm-updates/main/releases/amg-crm-0.9.3.zip",
-    "sha256":  "8c5e3ebffd1f7fc825b8fbeb024b33d7d943c1d661700b8536509a9da7390324",
-    "size":  819025
+    "sha256":  "482a660a99792952aaa609415fba636a38dcbd4e9e6365757e83540ba38b7697",
+    "size":  819027
 }
