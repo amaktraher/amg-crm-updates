@@ -1,8 +1,8 @@
 {
     "version":  "0.9.8",
-    "publishedAt":  "2026-11-29T17:54:37+03:00",
-    "notes":  "Красивое окно обновления",
+    "publishedAt":  "2026-11-29T17:55:00+03:00",
+    "notes":  "Окно обновления",
     "file":  "https://raw.githubusercontent.com/amaktraher/amg-crm-updates/main/releases/amg-crm-0.9.8.zip",
-    "sha256":  "41c25651a9bfcd0f4621dddc3454be509b57cf323eff32516b9a65607b623a9e",
+    "sha256":  "208a9543daa358be85ca68895559392dd60fb98cb2f318fed314cb7ca4e8195b",
     "size":  825030
 }
