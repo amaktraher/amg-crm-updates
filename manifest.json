@@ -1,8 +1,8 @@
 {
-    "version":  "0.8.2",
-    "publishedAt":  "2026-11-29T15:09:53+03:00",
-    "notes":  "У магазинов чаты в разделе Авито",
-    "file":  "https://raw.githubusercontent.com/amaktraher/amg-crm-updates/main/releases/amg-crm-0.8.2.zip",
-    "sha256":  "9a112f682561770098ce1cd02be5c8a589e904e28dff7377c677c2f100df77af",
-    "size":  447197
+    "version":  "0.8.3",
+    "publishedAt":  "2026-11-29T15:23:34+03:00",
+    "notes":  "Подключение к серверу из программы",
+    "file":  "https://raw.githubusercontent.com/amaktraher/amg-crm-updates/main/releases/amg-crm-0.8.3.zip",
+    "sha256":  "b26046a905627723bb602b2cd1413b152580e9218a345af89a6e9b3ee26cefea",
+    "size":  448056
 }
