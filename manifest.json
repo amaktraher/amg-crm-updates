@@ -1,8 +1,8 @@
 {
     "version":  "0.10.5",
-    "publishedAt":  "2026-11-29T20:55:24+03:00",
-    "notes":  "Окно обновления клиента",
+    "publishedAt":  "2026-11-29T20:59:37+03:00",
+    "notes":  "Клиент: тихое обновление и окно",
     "file":  "https://raw.githubusercontent.com/amaktraher/amg-crm-updates/main/releases/amg-crm-0.10.5.zip",
-    "sha256":  "3869d2342dd517c11f31566a04ee53bea73ac20992c80add9b87eae3a3b74fb8",
-    "size":  791913
+    "sha256":  "568d9f670c7eee0781b17338f181194d3f345e7d19457beb766ed17f98f70e79",
+    "size":  792272
 }
