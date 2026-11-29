@@ -1,8 +1,8 @@
 {
     "version":  "0.10.2",
-    "publishedAt":  "2026-11-29T20:26:43+03:00",
-    "notes":  "Обзор: комментарий; магазины добавляют карточки Авито без дублей",
+    "publishedAt":  "2026-11-29T20:27:04+03:00",
+    "notes":  "Комментарии в обзоре, карточки магазинов",
     "file":  "https://raw.githubusercontent.com/amaktraher/amg-crm-updates/main/releases/amg-crm-0.10.2.zip",
-    "sha256":  "2bee6be89d1070610558aeda247a834ab80f06292a5cd4f97c4b3583a17cd8fc",
-    "size":  829644
+    "sha256":  "e382b2db78ce211cead45866c2b2b80777f84357b9cb35afec04383aab19dfb6",
+    "size":  829646
 }
