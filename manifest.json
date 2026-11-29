@@ -1,8 +1,8 @@
 {
     "version":  "0.9.2",
-    "publishedAt":  "2026-11-29T17:05:52+03:00",
-    "notes":  "Сохранение задачи закрывает окно; повторный запуск показывает окно",
+    "publishedAt":  "2026-11-29T17:06:13+03:00",
+    "notes":  "Сохранение задачи",
     "file":  "https://raw.githubusercontent.com/amaktraher/amg-crm-updates/main/releases/amg-crm-0.9.2.zip",
-    "sha256":  "ce9e1937b2ac3d00c6d85e99de6f4fa1199c476f68db0b661a0ab43a4d4ad730",
-    "size":  818651
+    "sha256":  "1ff70bcbde231d7eac1f184cdf7656257875a1bffc78451c9c43cba361064ba4",
+    "size":  819028
 }
