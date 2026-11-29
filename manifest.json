@@ -1,8 +1,8 @@
 {
     "version":  "0.10.0",
-    "publishedAt":  "2026-11-29T18:05:19+03:00",
-    "notes":  "Уведомления магазинам; в задачах комментарий вместо номера",
+    "publishedAt":  "2026-11-29T18:05:41+03:00",
+    "notes":  "Уведомления и комментарии",
     "file":  "https://raw.githubusercontent.com/amaktraher/amg-crm-updates/main/releases/amg-crm-0.10.0.zip",
-    "sha256":  "44092007805767166adb8f1ae0ff752b285740863c54c9caad465ebcff85639c",
-    "size":  829077
+    "sha256":  "24989a9d774ecaa9b9afb321a9e7bd419603369d2a6b4e2c536115d329546fea",
+    "size":  829087
 }
