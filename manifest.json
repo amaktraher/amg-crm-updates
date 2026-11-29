@@ -1,8 +1,8 @@
 {
-    "version":  "0.8.1",
-    "publishedAt":  "2026-11-29T14:33:19+03:00",
-    "notes":  "Кнопка «Включить режим сервера» в профиле",
-    "file":  "https://raw.githubusercontent.com/amaktraher/amg-crm-updates/main/releases/amg-crm-0.8.1.zip",
-    "sha256":  "ff2419d25bf922245ee848e63e1b249c89666b69b67d0090a2ce404301e2ae4e",
-    "size":  447040
+    "version":  "0.8.2",
+    "publishedAt":  "2026-11-29T15:09:53+03:00",
+    "notes":  "У магазинов чаты в разделе Авито",
+    "file":  "https://raw.githubusercontent.com/amaktraher/amg-crm-updates/main/releases/amg-crm-0.8.2.zip",
+    "sha256":  "9a112f682561770098ce1cd02be5c8a589e904e28dff7377c677c2f100df77af",
+    "size":  447197
 }
