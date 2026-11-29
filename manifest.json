@@ -1,8 +1,8 @@
 {
-    "version":  "0.10.2",
-    "publishedAt":  "2026-11-29T20:27:04+03:00",
-    "notes":  "Комментарии в обзоре, карточки магазинов",
-    "file":  "https://raw.githubusercontent.com/amaktraher/amg-crm-updates/main/releases/amg-crm-0.10.2.zip",
-    "sha256":  "e382b2db78ce211cead45866c2b2b80777f84357b9cb35afec04383aab19dfb6",
+    "version":  "0.10.3",
+    "publishedAt":  "2026-11-29T20:38:11+03:00",
+    "notes":  "Клиенты лечатся сами: обновление без установщика",
+    "file":  "https://raw.githubusercontent.com/amaktraher/amg-crm-updates/main/releases/amg-crm-0.10.3.zip",
+    "sha256":  "1a3508a569d30a960e72d3b0555bb15b7394d1372c7154cfa8d55fd07a3d9911",
     "size":  829646
 }
