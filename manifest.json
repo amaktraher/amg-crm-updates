@@ -1,8 +1,8 @@
 {
     "version":  "0.9.1",
-    "publishedAt":  "2026-11-29T16:46:35+03:00",
-    "notes":  "Тихая установка клиента в свою папку",
+    "publishedAt":  "2026-11-29T16:46:57+03:00",
+    "notes":  "Тихая установка клиента",
     "file":  "https://raw.githubusercontent.com/amaktraher/amg-crm-updates/main/releases/amg-crm-0.9.1.zip",
-    "sha256":  "a8c6a4dc65fdbcd6508346701a651770a8392de89220dd12aad62a895817ca57",
+    "sha256":  "1eabe1ed546eb581b5d95701c41c44faa52e7d9f3e9d8fbe8e95006f60c65ec3",
     "size":  818226
 }
