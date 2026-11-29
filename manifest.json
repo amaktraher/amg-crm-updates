@@ -1,8 +1,8 @@
 {
-    "version":  "0.9.6",
-    "publishedAt":  "2026-11-29T17:45:04+03:00",
-    "notes":  "Задача: окно закрывается",
-    "file":  "https://raw.githubusercontent.com/amaktraher/amg-crm-updates/main/releases/amg-crm-0.9.6.zip",
-    "sha256":  "5c14e3496752747d50450bacd41c5f323d64fbb3560c830bf8dbaf858ab2d8a2",
-    "size":  820220
+    "version":  "0.9.7",
+    "publishedAt":  "2026-11-29T17:49:15+03:00",
+    "notes":  "Одно уведомление о задаче, красивая карточка",
+    "file":  "https://raw.githubusercontent.com/amaktraher/amg-crm-updates/main/releases/amg-crm-0.9.7.zip",
+    "sha256":  "8122269ca93504c6be5442c14d82384e9c45dd3885f0c072187c7bc1913172f6",
+    "size":  820658
 }
