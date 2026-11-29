@@ -1,8 +1,8 @@
 {
-    "version":  "0.9.5",
-    "publishedAt":  "2026-11-29T17:39:52+03:00",
-    "notes":  "Задачи для магазинов",
-    "file":  "https://raw.githubusercontent.com/amaktraher/amg-crm-updates/main/releases/amg-crm-0.9.5.zip",
-    "sha256":  "e54c68dbc8059ce05434683e84381806118e17eb985e427c1f37051541c03abc",
-    "size":  820168
+    "version":  "0.9.6",
+    "publishedAt":  "2026-11-29T17:44:42+03:00",
+    "notes":  "Задача: после сохранения окно закрывается",
+    "file":  "https://raw.githubusercontent.com/amaktraher/amg-crm-updates/main/releases/amg-crm-0.9.6.zip",
+    "sha256":  "f66f0bb98f96699a67bc28a74d1a2b77d2fb14e68d26d7540b061df071f54d0e",
+    "size":  820221
 }
