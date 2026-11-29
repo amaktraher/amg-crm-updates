@@ -1,8 +1,8 @@
 {
-    "version":  "0.8.8",
-    "publishedAt":  "2026-11-29T16:35:56+03:00",
-    "notes":  "Автообновление клиента: исправлен HTTPS",
-    "file":  "https://raw.githubusercontent.com/amaktraher/amg-crm-updates/main/releases/amg-crm-0.8.8.zip",
-    "sha256":  "358da8361913f62ea00d7634d53fda1e1e1ec65b8dd9746d303f899a62425fdb",
-    "size":  815840
+    "version":  "0.8.9",
+    "publishedAt":  "2026-11-29T16:38:44+03:00",
+    "notes":  "Сохранение задачи не зависает",
+    "file":  "https://raw.githubusercontent.com/amaktraher/amg-crm-updates/main/releases/amg-crm-0.8.9.zip",
+    "sha256":  "c7d1570a45bd42bf43989dd2ffff08077677922972df08299b13e0f6ccc6b833",
+    "size":  815956
 }
