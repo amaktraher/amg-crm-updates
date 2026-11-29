@@ -1,8 +1,8 @@
 {
     "version":  "0.9.4",
-    "publishedAt":  "2026-11-29T17:15:23+03:00",
-    "notes":  "Клиент: версия при установке",
+    "publishedAt":  "2026-11-29T17:20:55+03:00",
+    "notes":  "Клиент: установка без цикла перезапуска",
     "file":  "https://raw.githubusercontent.com/amaktraher/amg-crm-updates/main/releases/amg-crm-0.9.4.zip",
-    "sha256":  "16ab35b1a6999d5950995a4077d399f92bc34cb297c80290efa5993c27ae310a",
-    "size":  819158
+    "sha256":  "d97a49ee9fad30f641c3884b6b257b369024eb4b5fcabc96828b723ca5177873",
+    "size":  819944
 }
