@@ -1,8 +1,8 @@
 {
     "version":  "0.9.5",
-    "publishedAt":  "2026-11-29T17:39:28+03:00",
-    "notes":  "Задачи доступны магазинам; исправлены права",
+    "publishedAt":  "2026-11-29T17:39:52+03:00",
+    "notes":  "Задачи для магазинов",
     "file":  "https://raw.githubusercontent.com/amaktraher/amg-crm-updates/main/releases/amg-crm-0.9.5.zip",
-    "sha256":  "13d055d9d65a035951e5b2b117ebb605658afe1a382c8ae040ade7d6890f12da",
-    "size":  820166
+    "sha256":  "e54c68dbc8059ce05434683e84381806118e17eb985e427c1f37051541c03abc",
+    "size":  820168
 }
