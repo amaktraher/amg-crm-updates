@@ -1,8 +1,8 @@
 {
     "version":  "0.8.7",
-    "publishedAt":  "2026-11-29T16:33:54+03:00",
+    "publishedAt":  "2026-11-29T16:34:25+03:00",
     "notes":  "Автообновление магазинных ПК",
     "file":  "https://raw.githubusercontent.com/amaktraher/amg-crm-updates/main/releases/amg-crm-0.8.7.zip",
-    "sha256":  "8b0a9e2ddfea31c4388f90deb6df0d3047d5600422367eb109a910b6b073d312",
-    "size":  813794
+    "sha256":  "8ad35ffcd6a41d4b37726109d71b76cdb24385f05aa8d42e32f0067706e3fdef",
+    "size":  815782
 }
