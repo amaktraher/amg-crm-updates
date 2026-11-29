@@ -1,8 +1,8 @@
 {
     "version":  "0.9.7",
-    "publishedAt":  "2026-11-29T17:49:15+03:00",
-    "notes":  "Одно уведомление о задаче, красивая карточка",
+    "publishedAt":  "2026-11-29T17:49:38+03:00",
+    "notes":  "Одно уведомление",
     "file":  "https://raw.githubusercontent.com/amaktraher/amg-crm-updates/main/releases/amg-crm-0.9.7.zip",
-    "sha256":  "8122269ca93504c6be5442c14d82384e9c45dd3885f0c072187c7bc1913172f6",
-    "size":  820658
+    "sha256":  "9849b01f7d77a28d1bcd8ec5881c77b290f1e930022dd509f6ba1515ce548837",
+    "size":  820999
 }
