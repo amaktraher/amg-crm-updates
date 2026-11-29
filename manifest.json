@@ -1,8 +1,8 @@
 {
     "version":  "0.8.9",
-    "publishedAt":  "2026-11-29T16:38:44+03:00",
+    "publishedAt":  "2026-11-29T16:39:06+03:00",
     "notes":  "Сохранение задачи не зависает",
     "file":  "https://raw.githubusercontent.com/amaktraher/amg-crm-updates/main/releases/amg-crm-0.8.9.zip",
-    "sha256":  "c7d1570a45bd42bf43989dd2ffff08077677922972df08299b13e0f6ccc6b833",
-    "size":  815956
+    "sha256":  "db7f2726a2df3c27445e13e7e13cc450e053bcfe7cada2113886f5b68c0dfaf9",
+    "size":  815958
 }
