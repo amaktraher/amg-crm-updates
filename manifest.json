@@ -1,8 +1,8 @@
 {
-    "version":  "0.9.0",
-    "publishedAt":  "2026-11-29T16:43:53+03:00",
-    "notes":  "Полномочия сотрудников",
-    "file":  "https://raw.githubusercontent.com/amaktraher/amg-crm-updates/main/releases/amg-crm-0.9.0.zip",
-    "sha256":  "36e9b712d6c26749fb82b5e9a81965e4766e2801b5d1b9027bf8b8dbecc3a141",
-    "size":  818219
+    "version":  "0.9.1",
+    "publishedAt":  "2026-11-29T16:46:35+03:00",
+    "notes":  "Тихая установка клиента в свою папку",
+    "file":  "https://raw.githubusercontent.com/amaktraher/amg-crm-updates/main/releases/amg-crm-0.9.1.zip",
+    "sha256":  "a8c6a4dc65fdbcd6508346701a651770a8392de89220dd12aad62a895817ca57",
+    "size":  818226
 }
