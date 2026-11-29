@@ -1,8 +1,8 @@
 {
-    "version":  "0.8.3",
-    "publishedAt":  "2026-11-29T15:23:34+03:00",
-    "notes":  "Подключение к серверу из программы",
-    "file":  "https://raw.githubusercontent.com/amaktraher/amg-crm-updates/main/releases/amg-crm-0.8.3.zip",
-    "sha256":  "b26046a905627723bb602b2cd1413b152580e9218a345af89a6e9b3ee26cefea",
-    "size":  448056
+    "version":  "0.8.4",
+    "publishedAt":  "2026-11-29T15:58:42+03:00",
+    "notes":  "Напоминания о задачах в указанное время",
+    "file":  "https://raw.githubusercontent.com/amaktraher/amg-crm-updates/main/releases/amg-crm-0.8.4.zip",
+    "sha256":  "7f6e92f3d77402617167112a7671a626056fb29925623db3c3f0d660db56cfb1",
+    "size":  450571
 }
