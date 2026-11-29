@@ -1,8 +1,8 @@
 {
-    "version":  "0.9.1",
-    "publishedAt":  "2026-11-29T16:46:57+03:00",
-    "notes":  "Тихая установка клиента",
-    "file":  "https://raw.githubusercontent.com/amaktraher/amg-crm-updates/main/releases/amg-crm-0.9.1.zip",
-    "sha256":  "1eabe1ed546eb581b5d95701c41c44faa52e7d9f3e9d8fbe8e95006f60c65ec3",
-    "size":  818226
+    "version":  "0.9.2",
+    "publishedAt":  "2026-11-29T17:05:52+03:00",
+    "notes":  "Сохранение задачи закрывает окно; повторный запуск показывает окно",
+    "file":  "https://raw.githubusercontent.com/amaktraher/amg-crm-updates/main/releases/amg-crm-0.9.2.zip",
+    "sha256":  "ce9e1937b2ac3d00c6d85e99de6f4fa1199c476f68db0b661a0ab43a4d4ad730",
+    "size":  818651
 }
