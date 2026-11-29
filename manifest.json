@@ -1,8 +1,8 @@
 {
-    "version":  "0.9.7",
-    "publishedAt":  "2026-11-29T17:49:38+03:00",
-    "notes":  "Одно уведомление",
-    "file":  "https://raw.githubusercontent.com/amaktraher/amg-crm-updates/main/releases/amg-crm-0.9.7.zip",
-    "sha256":  "9849b01f7d77a28d1bcd8ec5881c77b290f1e930022dd509f6ba1515ce548837",
-    "size":  820999
+    "version":  "0.9.8",
+    "publishedAt":  "2026-11-29T17:54:37+03:00",
+    "notes":  "Красивое окно обновления",
+    "file":  "https://raw.githubusercontent.com/amaktraher/amg-crm-updates/main/releases/amg-crm-0.9.8.zip",
+    "sha256":  "41c25651a9bfcd0f4621dddc3454be509b57cf323eff32516b9a65607b623a9e",
+    "size":  825030
 }
