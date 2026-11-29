@@ -1,8 +1,8 @@
 {
     "version":  "0.10.3",
-    "publishedAt":  "2026-11-29T20:38:11+03:00",
-    "notes":  "Клиенты лечатся сами: обновление без установщика",
+    "publishedAt":  "2026-11-29T20:38:33+03:00",
+    "notes":  "Самообновление клиентов",
     "file":  "https://raw.githubusercontent.com/amaktraher/amg-crm-updates/main/releases/amg-crm-0.10.3.zip",
-    "sha256":  "1a3508a569d30a960e72d3b0555bb15b7394d1372c7154cfa8d55fd07a3d9911",
-    "size":  829646
+    "sha256":  "8a0750d46c62216b1583144a771317f7f157bf589d328bb4586b2711d0a5a6a9",
+    "size":  790350
 }
