@@ -1,8 +1,8 @@
 {
-    "version":  "0.9.9",
-    "publishedAt":  "2026-11-29T17:56:43+03:00",
-    "notes":  "Единое поведение",
-    "file":  "https://raw.githubusercontent.com/amaktraher/amg-crm-updates/main/releases/amg-crm-0.9.9.zip",
-    "sha256":  "70179066dbe86beefb3ec320c07a70f6eb01437e6b6596b3bc05192b9e2f750e",
-    "size":  829147
+    "version":  "0.10.0",
+    "publishedAt":  "2026-11-29T18:05:19+03:00",
+    "notes":  "Уведомления магазинам; в задачах комментарий вместо номера",
+    "file":  "https://raw.githubusercontent.com/amaktraher/amg-crm-updates/main/releases/amg-crm-0.10.0.zip",
+    "sha256":  "44092007805767166adb8f1ae0ff752b285740863c54c9caad465ebcff85639c",
+    "size":  829077
 }
