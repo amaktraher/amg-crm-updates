@@ -1,8 +1,8 @@
 {
-    "version":  "0.8.5",
-    "publishedAt":  "2026-11-29T16:09:17+03:00",
-    "notes":  "Напоминания о задачах: окно справа внизу",
-    "file":  "https://raw.githubusercontent.com/amaktraher/amg-crm-updates/main/releases/amg-crm-0.8.5.zip",
-    "sha256":  "01bfc2bbccde37961395a14eb6a9f613421ea8c29c62ebbbc0432b2a98705102",
-    "size":  451534
+    "version":  "0.8.6",
+    "publishedAt":  "2026-11-29T16:19:26+03:00",
+    "notes":  "Обновление программы магазинного ПК скачивается с сервера",
+    "file":  "https://raw.githubusercontent.com/amaktraher/amg-crm-updates/main/releases/amg-crm-0.8.6.zip",
+    "sha256":  "9966b374290945cfaca7a23592566a64002de33cb2ea64b009e225e5aa6bf54f",
+    "size":  811991
 }
