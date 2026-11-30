@@ -1,8 +1,8 @@
 {
     "version":  "0.10.9",
-    "publishedAt":  "2026-11-30T11:41:11+03:00",
-    "notes":  "Журнал запросов клиентов для удалённой диагностики",
+    "publishedAt":  "2026-11-30T11:41:38+03:00",
+    "notes":  "Журнал запросов",
     "file":  "https://raw.githubusercontent.com/amaktraher/amg-crm-updates/main/releases/amg-crm-0.10.9.zip",
-    "sha256":  "1274d8ea1ce447075764bb930b7bfa8e9dd5c0046d4fbe90dbc7622dbaa3a271",
-    "size":  795076
+    "sha256":  "dd811cfd4bcd1ee4a3739d3e103356ecd14ce8780584fef1da3533ccac7c0f3c",
+    "size":  795075
 }
