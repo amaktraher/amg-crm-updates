@@ -1,8 +1,8 @@
 {
-    "version":  "0.10.7",
-    "publishedAt":  "2026-11-30T11:16:43+03:00",
-    "notes":  "Защита серверной копии",
-    "file":  "https://raw.githubusercontent.com/amaktraher/amg-crm-updates/main/releases/amg-crm-0.10.7.zip",
-    "sha256":  "7f15df41f2672a928f0fc73bfd1f252f7f1bb58b1f6dd1f13c6c9120209f7695",
-    "size":  793038
+    "version":  "0.10.8",
+    "publishedAt":  "2026-11-30T11:31:55+03:00",
+    "notes":  "Удалённая диагностика клиентов",
+    "file":  "https://raw.githubusercontent.com/amaktraher/amg-crm-updates/main/releases/amg-crm-0.10.8.zip",
+    "sha256":  "9c68aee0dcae484de31a8e8ec5a7e6cb1eae16f2bb770743ff0b5fa78ab9ccb2",
+    "size":  793688
 }
