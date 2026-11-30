@@ -1,8 +1,8 @@
 {
     "version":  "0.10.8",
-    "publishedAt":  "2026-11-30T11:31:55+03:00",
-    "notes":  "Удалённая диагностика клиентов",
+    "publishedAt":  "2026-11-30T11:32:20+03:00",
+    "notes":  "Диагностика клиентов",
     "file":  "https://raw.githubusercontent.com/amaktraher/amg-crm-updates/main/releases/amg-crm-0.10.8.zip",
-    "sha256":  "9c68aee0dcae484de31a8e8ec5a7e6cb1eae16f2bb770743ff0b5fa78ab9ccb2",
-    "size":  793688
+    "sha256":  "2ce238512a3f1c1d79e4e89fc0fa3741805f543463c0ea11bfe2c3d36be8368b",
+    "size":  794877
 }
