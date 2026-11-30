@@ -1,8 +1,8 @@
 {
     "version":  "0.10.10",
-    "publishedAt":  "2026-11-30T11:55:51+03:00",
-    "notes":  "Правильная версия в установленных приложениях и ярлыки",
+    "publishedAt":  "2026-11-30T11:56:19+03:00",
+    "notes":  "Версия и ярлыки",
     "file":  "https://raw.githubusercontent.com/amaktraher/amg-crm-updates/main/releases/amg-crm-0.10.10.zip",
-    "sha256":  "2822defef954e40a33eee2775f9f1fbe6ebd941f76d3bb941423f547ae5e3aee",
-    "size":  795074
+    "sha256":  "1d214d5a93c02f6e50a6e4421da43ce3d6c9a8bf0dc42e92fadbfed7597dd7a7",
+    "size":  1151817
 }
