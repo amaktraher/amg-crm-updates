@@ -1,8 +1,8 @@
 {
     "version":  "0.10.7",
-    "publishedAt":  "2026-11-30T11:14:47+03:00",
-    "notes":  "Не трогаем серверные копии",
+    "publishedAt":  "2026-11-30T11:15:32+03:00",
+    "notes":  "Защита серверной копии",
     "file":  "https://raw.githubusercontent.com/amaktraher/amg-crm-updates/main/releases/amg-crm-0.10.7.zip",
-    "sha256":  "00206144424abbde9efcb41b0cf8992385ffcfecc08a9bb9f71e834f79d94d14",
-    "size":  792956
+    "sha256":  "d90f9e45930ce44580520e04cd257868402bc27866f215a6b54817da0addcd4d",
+    "size":  793032
 }
