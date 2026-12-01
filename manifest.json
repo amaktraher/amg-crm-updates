@@ -1,8 +1,8 @@
 {
     "version":  "0.10.16",
-    "publishedAt":  "2026-12-01T15:42:22+03:00",
-    "notes":  "Обновление клиента работает в папке с серверными файлами",
+    "publishedAt":  "2026-12-01T15:42:50+03:00",
+    "notes":  "Клиент обновляется в любой папке",
     "file":  "https://raw.githubusercontent.com/amaktraher/amg-crm-updates/main/releases/amg-crm-0.10.16.zip",
-    "sha256":  "ec57083fdc0bea83b987a742726d41c95064638c70b1ac7448f96d1b8c753e5e",
-    "size":  1158422
+    "sha256":  "d82baca692bdb4e0c211f074a7790159fa77c17043f3b3e35e0cec6e7a7d3b79",
+    "size":  1158419
 }
