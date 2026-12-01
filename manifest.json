@@ -1,8 +1,8 @@
 {
-    "version":  "0.10.17",
-    "publishedAt":  "2026-12-01T16:08:00+03:00",
-    "notes":  "Авито по месяцам",
-    "file":  "https://raw.githubusercontent.com/amaktraher/amg-crm-updates/main/releases/amg-crm-0.10.17.zip",
-    "sha256":  "e63ea92ae5be586a324f4840dc55bc67d9d7c9c2d37569d0675a587608d89372",
-    "size":  1158767
+    "version":  "0.10.18",
+    "publishedAt":  "2026-12-01T16:32:19+03:00",
+    "notes":  "Авито: синхронизация всех листов месяцев",
+    "file":  "https://raw.githubusercontent.com/amaktraher/amg-crm-updates/main/releases/amg-crm-0.10.18.zip",
+    "sha256":  "bd9e46fdcccfbe6150def49d3b9f1d6030ce8dc81a373464fada6fcba78530ff",
+    "size":  1158744
 }
