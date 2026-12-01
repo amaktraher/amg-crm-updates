@@ -1,8 +1,8 @@
 {
-    "version":  "0.10.14",
-    "publishedAt":  "2026-12-01T14:17:00+03:00",
-    "notes":  "Магазины и звонки",
-    "file":  "https://raw.githubusercontent.com/amaktraher/amg-crm-updates/main/releases/amg-crm-0.10.14.zip",
-    "sha256":  "f20999c4459b934f132a3073431d2d79cb82525175f4b3d927a079de745a6ad1",
-    "size":  1158422
+    "version":  "0.10.15",
+    "publishedAt":  "2026-12-01T15:06:17+03:00",
+    "notes":  "Звонки: без дублей при повторе",
+    "file":  "https://raw.githubusercontent.com/amaktraher/amg-crm-updates/main/releases/amg-crm-0.10.15.zip",
+    "sha256":  "3f2d2d8ce6f6e59581a9edecbb9a2ef26f36ce63e202f34f7229306b0215082e",
+    "size":  1158419
 }
