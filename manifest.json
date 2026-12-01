@@ -1,8 +1,8 @@
 {
     "version":  "0.10.11",
-    "publishedAt":  "2026-12-01T12:00:30+03:00",
-    "notes":  "Ярлыки",
+    "publishedAt":  "2026-12-01T12:01:50+03:00",
+    "notes":  "Сборка не трогает рабочую программу",
     "file":  "https://raw.githubusercontent.com/amaktraher/amg-crm-updates/main/releases/amg-crm-0.10.11.zip",
-    "sha256":  "0ea27df093f3c664c03594a3f680d491703495b5c53a449b798745f7907c7466",
-    "size":  1157689
+    "sha256":  "90914652a98dc2fd8995317bec6ac410ef1f3dff94346dd59c610e3f030e5718",
+    "size":  1157747
 }
