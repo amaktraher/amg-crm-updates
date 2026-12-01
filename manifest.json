@@ -1,8 +1,8 @@
 {
     "version":  "0.10.14",
-    "publishedAt":  "2026-12-01T14:16:33+03:00",
-    "notes":  "Магазины из таблицы (Калининград1) и повторная отправка звонков",
+    "publishedAt":  "2026-12-01T14:17:00+03:00",
+    "notes":  "Магазины и звонки",
     "file":  "https://raw.githubusercontent.com/amaktraher/amg-crm-updates/main/releases/amg-crm-0.10.14.zip",
-    "sha256":  "fb6a4d6b32e9195819b57e3b9e13719cc8ef9f4f376a0f8241b77e1a542b3aad",
-    "size":  1158421
+    "sha256":  "f20999c4459b934f132a3073431d2d79cb82525175f4b3d927a079de745a6ad1",
+    "size":  1158422
 }
