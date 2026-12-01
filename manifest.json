@@ -1,8 +1,8 @@
 {
-    "version":  "0.10.12",
-    "publishedAt":  "2026-12-01T12:08:34+03:00",
-    "notes":  "Звонки в Google",
-    "file":  "https://raw.githubusercontent.com/amaktraher/amg-crm-updates/main/releases/amg-crm-0.10.12.zip",
-    "sha256":  "71001cb6e47cbecfd207d518673c3a1feea608ac460fad76654fbbcdc1847d78",
-    "size":  1158197
+    "version":  "0.10.13",
+    "publishedAt":  "2026-12-01T12:09:49+03:00",
+    "notes":  "У админа одна вкладка: Авито — все чаты",
+    "file":  "https://raw.githubusercontent.com/amaktraher/amg-crm-updates/main/releases/amg-crm-0.10.13.zip",
+    "sha256":  "59978d06a61b7c772c4d272b16e8c3ac7011af603395af45e29e58b17d53c7cd",
+    "size":  1158192
 }
