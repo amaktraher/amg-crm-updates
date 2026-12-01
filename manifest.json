@@ -1,8 +1,8 @@
 {
-    "version":  "0.10.10",
-    "publishedAt":  "2026-11-30T11:56:19+03:00",
-    "notes":  "Версия и ярлыки",
-    "file":  "https://raw.githubusercontent.com/amaktraher/amg-crm-updates/main/releases/amg-crm-0.10.10.zip",
-    "sha256":  "1d214d5a93c02f6e50a6e4421da43ce3d6c9a8bf0dc42e92fadbfed7597dd7a7",
-    "size":  1151817
+    "version":  "0.10.11",
+    "publishedAt":  "2026-12-01T11:45:04+03:00",
+    "notes":  "Авито все чаты; синхронизация Google Таблиц",
+    "file":  "https://raw.githubusercontent.com/amaktraher/amg-crm-updates/main/releases/amg-crm-0.10.11.zip",
+    "sha256":  "898443b497fee07627902e47b76001cdc817fb2cffc2d85ceab36029c6861aee",
+    "size":  1157656
 }
