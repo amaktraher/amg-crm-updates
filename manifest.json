@@ -1,8 +1,8 @@
 {
-    "version":  "0.10.13",
-    "publishedAt":  "2026-12-01T12:10:40+03:00",
-    "notes":  "Одна вкладка Авито у админа",
-    "file":  "https://raw.githubusercontent.com/amaktraher/amg-crm-updates/main/releases/amg-crm-0.10.13.zip",
-    "sha256":  "8efaf22473d3e087685000131e3bcfa4172b5f86edfa067c2c3e168963b6898c",
-    "size":  1158191
+    "version":  "0.10.14",
+    "publishedAt":  "2026-12-01T14:16:33+03:00",
+    "notes":  "Магазины из таблицы (Калининград1) и повторная отправка звонков",
+    "file":  "https://raw.githubusercontent.com/amaktraher/amg-crm-updates/main/releases/amg-crm-0.10.14.zip",
+    "sha256":  "fb6a4d6b32e9195819b57e3b9e13719cc8ef9f4f376a0f8241b77e1a542b3aad",
+    "size":  1158421
 }
