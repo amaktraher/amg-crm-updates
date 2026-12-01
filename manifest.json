@@ -1,8 +1,8 @@
 {
     "version":  "0.10.11",
-    "publishedAt":  "2026-12-01T11:45:34+03:00",
-    "notes":  "Google синхронизация",
+    "publishedAt":  "2026-12-01T12:00:02+03:00",
+    "notes":  "Установка без лишних ярлыков",
     "file":  "https://raw.githubusercontent.com/amaktraher/amg-crm-updates/main/releases/amg-crm-0.10.11.zip",
-    "sha256":  "d926babb0a02d6f013055d98a58776ac5ec9817b1ae668aa3f8336badc4ba682",
+    "sha256":  "f4787da221507480295791a0d856fe869d5f89c47aaa52802bb4f8f42d8a5e01",
     "size":  1157660
 }
