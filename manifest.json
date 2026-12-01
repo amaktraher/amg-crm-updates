@@ -1,8 +1,8 @@
 {
-    "version":  "0.10.11",
-    "publishedAt":  "2026-12-01T12:01:50+03:00",
-    "notes":  "Сборка не трогает рабочую программу",
-    "file":  "https://raw.githubusercontent.com/amaktraher/amg-crm-updates/main/releases/amg-crm-0.10.11.zip",
-    "sha256":  "90914652a98dc2fd8995317bec6ac410ef1f3dff94346dd59c610e3f030e5718",
-    "size":  1157747
+    "version":  "0.10.12",
+    "publishedAt":  "2026-12-01T12:08:07+03:00",
+    "notes":  "Звонки: лист месяца, повторная отправка, показ ошибок",
+    "file":  "https://raw.githubusercontent.com/amaktraher/amg-crm-updates/main/releases/amg-crm-0.10.12.zip",
+    "sha256":  "8258c40e1ac1b0a04a80b1a2e66fb4dc1ced3dd2b12830b36e3572e62fdeaacf",
+    "size":  1158200
 }
