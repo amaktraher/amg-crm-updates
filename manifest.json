@@ -1,8 +1,8 @@
 {
     "version":  "0.10.15",
-    "publishedAt":  "2026-12-01T15:06:17+03:00",
-    "notes":  "Звонки: без дублей при повторе",
+    "publishedAt":  "2026-12-01T15:06:51+03:00",
+    "notes":  "Звонки без дублей",
     "file":  "https://raw.githubusercontent.com/amaktraher/amg-crm-updates/main/releases/amg-crm-0.10.15.zip",
-    "sha256":  "3f2d2d8ce6f6e59581a9edecbb9a2ef26f36ce63e202f34f7229306b0215082e",
-    "size":  1158419
+    "sha256":  "85f7b3757d8a7e4b15e3f4c5c8503ce5825ecb990c87fd66ad6115c973fca576",
+    "size":  1158422
 }
