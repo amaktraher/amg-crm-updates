@@ -1,8 +1,8 @@
 {
-    "version":  "0.10.18",
-    "publishedAt":  "2026-12-01T16:32:46+03:00",
-    "notes":  "Все листы Авито",
-    "file":  "https://raw.githubusercontent.com/amaktraher/amg-crm-updates/main/releases/amg-crm-0.10.18.zip",
-    "sha256":  "1cf33b1cd96f86995aa74fa69771a730c85d3652aebb063f7d9cb9e2b23a0373",
-    "size":  1158740
+    "version":  "0.10.19",
+    "publishedAt":  "2026-12-01T17:46:53+03:00",
+    "notes":  "Все статусы Авито: без ответа, не целевой, ОПТ",
+    "file":  "https://raw.githubusercontent.com/amaktraher/amg-crm-updates/main/releases/amg-crm-0.10.19.zip",
+    "sha256":  "6936eca986dff099d718777c66962701d9232bc884b379175b93cfdf6acf2581",
+    "size":  1158918
 }
