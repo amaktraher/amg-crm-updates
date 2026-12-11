@@ -1,8 +1,8 @@
 {
     "version":  "0.10.20",
-    "publishedAt":  "2026-12-11T10:39:15+03:00",
-    "notes":  "Звонки: чтение из Обработки, дописывание без перезаписи, постоянные клиенты",
+    "publishedAt":  "2026-12-11T10:39:44+03:00",
+    "notes":  "Звонки из Обработки",
     "file":  "https://raw.githubusercontent.com/amaktraher/amg-crm-updates/main/releases/amg-crm-0.10.20.zip",
-    "sha256":  "4a0bd2fe2512e6cd4de6781f0316ac929bed8295e9fef1f0b8e3ec27b5bbf211",
-    "size":  1160945
+    "sha256":  "931b68cd144b905a3e0c0ff1f609805f279ef585c5b89a9842f154f0c44b0349",
+    "size":  1160955
 }
