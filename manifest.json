@@ -1,8 +1,8 @@
 {
-    "version":  "0.10.20",
-    "publishedAt":  "2026-12-11T10:39:44+03:00",
-    "notes":  "Звонки из Обработки",
-    "file":  "https://raw.githubusercontent.com/amaktraher/amg-crm-updates/main/releases/amg-crm-0.10.20.zip",
-    "sha256":  "931b68cd144b905a3e0c0ff1f609805f279ef585c5b89a9842f154f0c44b0349",
-    "size":  1160955
+    "version":  "0.10.21",
+    "publishedAt":  "2026-12-11T15:17:25+03:00",
+    "notes":  "Яркие цвета статусов в звонках и Авито",
+    "file":  "https://raw.githubusercontent.com/amaktraher/amg-crm-updates/main/releases/amg-crm-0.10.21.zip",
+    "sha256":  "efe78e8728827a691dee8c90db6ed804c63e8dda449b7412415228cabb733a02",
+    "size":  1161033
 }
