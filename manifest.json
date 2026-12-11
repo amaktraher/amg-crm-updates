@@ -1,8 +1,8 @@
 {
     "version":  "0.10.21",
-    "publishedAt":  "2026-12-11T15:17:25+03:00",
-    "notes":  "Яркие цвета статусов в звонках и Авито",
+    "publishedAt":  "2026-12-11T15:17:52+03:00",
+    "notes":  "Яркие цвета статусов",
     "file":  "https://raw.githubusercontent.com/amaktraher/amg-crm-updates/main/releases/amg-crm-0.10.21.zip",
-    "sha256":  "efe78e8728827a691dee8c90db6ed804c63e8dda449b7412415228cabb733a02",
-    "size":  1161033
+    "sha256":  "8584b95ed20968f421dd02d447dd3663a62404367037ec0cdbe8a599f9659a75",
+    "size":  1161023
 }
