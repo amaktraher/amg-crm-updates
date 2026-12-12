@@ -1,8 +1,8 @@
 {
-    "version":  "0.10.34",
-    "publishedAt":  "2026-12-12T16:09:57+03:00",
-    "notes":  "Доступ по магазинам",
-    "file":  "https://raw.githubusercontent.com/amaktraher/amg-crm-updates/main/releases/amg-crm-0.10.34.zip",
-    "sha256":  "4eb3da52d2c266bb7871a52bacf734d2a422c5780815208794066addf81fc168",
-    "size":  1167701
+    "version":  "0.10.35",
+    "publishedAt":  "2026-12-12T16:10:55+03:00",
+    "notes":  "Онлайн-статус сотрудников",
+    "file":  "https://raw.githubusercontent.com/amaktraher/amg-crm-updates/main/releases/amg-crm-0.10.35.zip",
+    "sha256":  "8b3c024ea1f244807d48c98a4efceef25753fd61cfc61e2504070e37d90d250e",
+    "size":  1167885
 }
