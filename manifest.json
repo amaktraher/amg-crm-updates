@@ -1,8 +1,8 @@
 {
     "version":  "0.10.33",
-    "publishedAt":  "2026-12-12T14:03:09+03:00",
-    "notes":  "Оживление чатов Авито и история покупок",
+    "publishedAt":  "2026-12-12T14:03:37+03:00",
+    "notes":  "Оживление чатов",
     "file":  "https://raw.githubusercontent.com/amaktraher/amg-crm-updates/main/releases/amg-crm-0.10.33.zip",
-    "sha256":  "9821691add3d540f45ca39845f908252414430058e855708ea9ecbab5a00a161",
-    "size":  1167003
+    "sha256":  "c213d88215a053a53fe91a8accf8ba5971eeb6a33637b3a2d67d5f278fb30dff",
+    "size":  1166997
 }
