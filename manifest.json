@@ -1,8 +1,8 @@
 {
     "version":  "0.10.30",
-    "publishedAt":  "2026-12-12T13:18:35+03:00",
-    "notes":  "История изменений в карточке Авито",
+    "publishedAt":  "2026-12-12T13:19:02+03:00",
+    "notes":  "История Авито",
     "file":  "https://raw.githubusercontent.com/amaktraher/amg-crm-updates/main/releases/amg-crm-0.10.30.zip",
-    "sha256":  "b3a10d9f636f46aa466127daa93f234f8184d19a230a9302b371770493508047",
-    "size":  1165915
+    "sha256":  "d3f32c3482d05c46138a87e0bd046a1aebf624234a88bc2754d8400124cab73f",
+    "size":  1165920
 }
