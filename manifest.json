@@ -1,8 +1,8 @@
 {
     "version":  "0.10.34",
-    "publishedAt":  "2026-12-12T16:09:25+03:00",
-    "notes":  "Доступ сотрудников к выбранным магазинам",
+    "publishedAt":  "2026-12-12T16:09:57+03:00",
+    "notes":  "Доступ по магазинам",
     "file":  "https://raw.githubusercontent.com/amaktraher/amg-crm-updates/main/releases/amg-crm-0.10.34.zip",
-    "sha256":  "2a51bc452407d19782a3460cc87734ace1fe5623c09edc082def0e588ce20cc1",
-    "size":  1167695
+    "sha256":  "4eb3da52d2c266bb7871a52bacf734d2a422c5780815208794066addf81fc168",
+    "size":  1167701
 }
