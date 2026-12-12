@@ -1,8 +1,8 @@
 {
-    "version":  "0.10.32",
-    "publishedAt":  "2026-12-12T13:38:50+03:00",
-    "notes":  "Не возвращать удалённые магазины",
-    "file":  "https://raw.githubusercontent.com/amaktraher/amg-crm-updates/main/releases/amg-crm-0.10.32.zip",
-    "sha256":  "47a3c668af25b49b0d725edf5c15600c2d055624b679f8ddd14954f891c3ef79",
-    "size":  1166258
+    "version":  "0.10.33",
+    "publishedAt":  "2026-12-12T14:03:09+03:00",
+    "notes":  "Оживление чатов Авито и история покупок",
+    "file":  "https://raw.githubusercontent.com/amaktraher/amg-crm-updates/main/releases/amg-crm-0.10.33.zip",
+    "sha256":  "9821691add3d540f45ca39845f908252414430058e855708ea9ecbab5a00a161",
+    "size":  1167003
 }
