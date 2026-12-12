@@ -1,8 +1,8 @@
 {
-    "version":  "0.10.33",
-    "publishedAt":  "2026-12-12T14:03:37+03:00",
-    "notes":  "Оживление чатов",
-    "file":  "https://raw.githubusercontent.com/amaktraher/amg-crm-updates/main/releases/amg-crm-0.10.33.zip",
-    "sha256":  "c213d88215a053a53fe91a8accf8ba5971eeb6a33637b3a2d67d5f278fb30dff",
-    "size":  1166997
+    "version":  "0.10.34",
+    "publishedAt":  "2026-12-12T16:09:25+03:00",
+    "notes":  "Доступ сотрудников к выбранным магазинам",
+    "file":  "https://raw.githubusercontent.com/amaktraher/amg-crm-updates/main/releases/amg-crm-0.10.34.zip",
+    "sha256":  "2a51bc452407d19782a3460cc87734ace1fe5623c09edc082def0e588ce20cc1",
+    "size":  1167695
 }
