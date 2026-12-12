@@ -1,8 +1,8 @@
 {
     "version":  "0.10.26",
-    "publishedAt":  "2026-12-12T12:23:16+03:00",
-    "notes":  "Массовые действия в звонках",
+    "publishedAt":  "2026-12-12T12:23:42+03:00",
+    "notes":  "Массовые действия",
     "file":  "https://raw.githubusercontent.com/amaktraher/amg-crm-updates/main/releases/amg-crm-0.10.26.zip",
-    "sha256":  "4d06747685f2d3463775f551f82bc969fc423fa1bc2623cd860d65f68683b50c",
-    "size":  1164090
+    "sha256":  "c120a0205a315740206b63b51da716e293923caf30455e7a739e15cdf1b60ce3",
+    "size":  1164084
 }
