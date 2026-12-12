@@ -1,8 +1,8 @@
 {
     "version":  "0.10.38",
-    "publishedAt":  "2026-12-12T18:31:52+03:00",
-    "notes":  "Шаблоны ответов для Авито",
+    "publishedAt":  "2026-12-12T18:32:20+03:00",
+    "notes":  "Шаблоны ответов",
     "file":  "https://raw.githubusercontent.com/amaktraher/amg-crm-updates/main/releases/amg-crm-0.10.38.zip",
-    "sha256":  "6e19480ca8658fbe6a3a7b27fdb9b3eb2a23d5d65a66956eb6bfd1f367b45bcf",
-    "size":  1169830
+    "sha256":  "6696ae4bb0d27345eb57ac922d22e2c9af34f920dcd0fbb2963f92f86ef775ed",
+    "size":  1169828
 }
