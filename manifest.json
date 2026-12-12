@@ -1,8 +1,8 @@
 {
-    "version":  "0.10.35",
-    "publishedAt":  "2026-12-12T16:11:28+03:00",
-    "notes":  "Онлайн статус",
-    "file":  "https://raw.githubusercontent.com/amaktraher/amg-crm-updates/main/releases/amg-crm-0.10.35.zip",
-    "sha256":  "b4604a68efb4c4f90f89286035e6d4d6006d5abbba7454fb0c42c723519dce39",
-    "size":  1167882
+    "version":  "0.10.36",
+    "publishedAt":  "2026-12-12T17:40:32+03:00",
+    "notes":  "Карточный вид для звонков и Авито",
+    "file":  "https://raw.githubusercontent.com/amaktraher/amg-crm-updates/main/releases/amg-crm-0.10.36.zip",
+    "sha256":  "c00c01477758f4e8f76657c57f19fb9a1405c865edb1ec8035b69d7d6286b3a8",
+    "size":  1168765
 }
