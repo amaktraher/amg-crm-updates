@@ -1,8 +1,8 @@
 {
     "version":  "0.10.28",
-    "publishedAt":  "2026-12-12T12:36:11+03:00",
-    "notes":  "Сводка звонков по магазинам на Обзоре",
+    "publishedAt":  "2026-12-12T12:36:39+03:00",
+    "notes":  "Сводка по магазинам",
     "file":  "https://raw.githubusercontent.com/amaktraher/amg-crm-updates/main/releases/amg-crm-0.10.28.zip",
-    "sha256":  "b2898295eafe4b2779fc49c061141e17006358fda563dd4b73a25c2397870ce9",
-    "size":  1164926
+    "sha256":  "c75698e1335cd8bfc70a6e803ea01668a61f747990ff566e459614c02a65ff90",
+    "size":  1164930
 }
