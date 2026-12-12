@@ -1,8 +1,8 @@
 {
-    "version":  "0.10.28",
-    "publishedAt":  "2026-12-12T12:36:39+03:00",
-    "notes":  "Сводка по магазинам",
-    "file":  "https://raw.githubusercontent.com/amaktraher/amg-crm-updates/main/releases/amg-crm-0.10.28.zip",
-    "sha256":  "c75698e1335cd8bfc70a6e803ea01668a61f747990ff566e459614c02a65ff90",
-    "size":  1164930
+    "version":  "0.10.29",
+    "publishedAt":  "2026-12-12T13:12:28+03:00",
+    "notes":  "История изменений в карточке звонка, быстрое создание задачи",
+    "file":  "https://raw.githubusercontent.com/amaktraher/amg-crm-updates/main/releases/amg-crm-0.10.29.zip",
+    "sha256":  "d6f06f4a419a37dc0a2e65999a968a300edfd6a6b9fa24042cb80aa3e982dbfb",
+    "size":  1165574
 }
