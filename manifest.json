@@ -1,8 +1,8 @@
 {
-    "version":  "0.10.21",
-    "publishedAt":  "2026-12-11T15:17:52+03:00",
-    "notes":  "Яркие цвета статусов",
-    "file":  "https://raw.githubusercontent.com/amaktraher/amg-crm-updates/main/releases/amg-crm-0.10.21.zip",
-    "sha256":  "8584b95ed20968f421dd02d447dd3663a62404367037ec0cdbe8a599f9659a75",
-    "size":  1161023
+    "version":  "0.10.22",
+    "publishedAt":  "2026-12-12T11:37:53+03:00",
+    "notes":  "Индикатор синхронизации, автозадача при отложенной покупке, детальный журнал изменений",
+    "file":  "https://raw.githubusercontent.com/amaktraher/amg-crm-updates/main/releases/amg-crm-0.10.22.zip",
+    "sha256":  "fe9940994651aba4fcb18e05142c49c03ce65c7807a0bcd81df01c6e1cc42318",
+    "size":  1161987
 }
