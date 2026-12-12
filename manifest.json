@@ -1,8 +1,8 @@
 {
     "version":  "0.10.25",
-    "publishedAt":  "2026-12-12T12:19:53+03:00",
-    "notes":  "Уведомления Авито: звук, окно, счётчик в меню",
+    "publishedAt":  "2026-12-12T12:20:20+03:00",
+    "notes":  "Уведомления Авито",
     "file":  "https://raw.githubusercontent.com/amaktraher/amg-crm-updates/main/releases/amg-crm-0.10.25.zip",
-    "sha256":  "9f490b9ff02a822b335cf600eee4fb44e827813f519cf9946626b5942180f042",
-    "size":  1163566
+    "sha256":  "5c7f7ae8eccc1e4bea4aa7e234c92dea7ed31ccb888931ec5e6546261d42290c",
+    "size":  1163573
 }
