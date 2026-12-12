@@ -1,8 +1,8 @@
 {
     "version":  "0.10.24",
-    "publishedAt":  "2026-12-12T12:09:29+03:00",
-    "notes":  "Синхронизация на вкладке Авито",
+    "publishedAt":  "2026-12-12T12:09:57+03:00",
+    "notes":  "Синхронизация Авито",
     "file":  "https://raw.githubusercontent.com/amaktraher/amg-crm-updates/main/releases/amg-crm-0.10.24.zip",
-    "sha256":  "d0ce17ef02fe1442f89ffb32794d9caa7f48f1cf04d78594795e2f9dc83ade61",
-    "size":  1163088
+    "sha256":  "c4684834f2fa16d1acff33c15daa9656a69a8e3a9523fb876853271a71c6ca2a",
+    "size":  1163079
 }
