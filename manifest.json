@@ -1,8 +1,8 @@
 {
-    "version":  "0.10.26",
-    "publishedAt":  "2026-12-12T12:23:42+03:00",
-    "notes":  "Массовые действия",
-    "file":  "https://raw.githubusercontent.com/amaktraher/amg-crm-updates/main/releases/amg-crm-0.10.26.zip",
-    "sha256":  "c120a0205a315740206b63b51da716e293923caf30455e7a739e15cdf1b60ce3",
-    "size":  1164084
+    "version":  "0.10.27",
+    "publishedAt":  "2026-12-12T12:31:05+03:00",
+    "notes":  "Массовые действия в Авито",
+    "file":  "https://raw.githubusercontent.com/amaktraher/amg-crm-updates/main/releases/amg-crm-0.10.27.zip",
+    "sha256":  "084508874f249b60c3d9a3da51b98fc7be6d49d085795530d8136bc4bc69a9c4",
+    "size":  1164570
 }
