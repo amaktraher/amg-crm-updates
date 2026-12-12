@@ -1,8 +1,8 @@
 {
     "version":  "0.10.22",
-    "publishedAt":  "2026-12-12T11:37:53+03:00",
-    "notes":  "Индикатор синхронизации, автозадача при отложенной покупке, детальный журнал изменений",
+    "publishedAt":  "2026-12-12T11:38:22+03:00",
+    "notes":  "Синхронизация и автозадачи",
     "file":  "https://raw.githubusercontent.com/amaktraher/amg-crm-updates/main/releases/amg-crm-0.10.22.zip",
-    "sha256":  "fe9940994651aba4fcb18e05142c49c03ce65c7807a0bcd81df01c6e1cc42318",
-    "size":  1161987
+    "sha256":  "ee17a8f534bbbd300a9bb64b3c88d22017e2f195d561e14898ca333dadfe25e6",
+    "size":  1161991
 }
