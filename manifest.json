@@ -1,8 +1,8 @@
 {
     "version":  "0.10.37",
-    "publishedAt":  "2026-12-12T17:48:30+03:00",
-    "notes":  "Авито: порционная загрузка по 100 карточек",
+    "publishedAt":  "2026-12-12T17:48:58+03:00",
+    "notes":  "Порционная загрузка",
     "file":  "https://raw.githubusercontent.com/amaktraher/amg-crm-updates/main/releases/amg-crm-0.10.37.zip",
-    "sha256":  "705c7f5492c11a0631e2686394365e737642b2f4a73b8ff725702ab97e5a58ec",
-    "size":  1168861
+    "sha256":  "e7d2a784ed0d9dee3b4d6272cbebe3521a685ec4e1aa3e9d2ab3d67518a5b9cb",
+    "size":  1168863
 }
