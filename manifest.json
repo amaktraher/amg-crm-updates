@@ -1,8 +1,8 @@
 {
     "version":  "0.10.32",
-    "publishedAt":  "2026-12-12T13:38:23+03:00",
-    "notes":  "Удалённые магазины больше не возвращаются при обновлении",
+    "publishedAt":  "2026-12-12T13:38:50+03:00",
+    "notes":  "Не возвращать удалённые магазины",
     "file":  "https://raw.githubusercontent.com/amaktraher/amg-crm-updates/main/releases/amg-crm-0.10.32.zip",
-    "sha256":  "f877fc7e6e723b8d5882f2e203263a8fdb02586ee6c830e0844d9d33b6742153",
-    "size":  1166248
+    "sha256":  "47a3c668af25b49b0d725edf5c15600c2d055624b679f8ddd14954f891c3ef79",
+    "size":  1166258
 }
