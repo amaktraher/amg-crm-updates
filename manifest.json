@@ -1,8 +1,8 @@
 {
-    "version":  "0.10.37",
-    "publishedAt":  "2026-12-12T17:48:58+03:00",
-    "notes":  "Порционная загрузка",
-    "file":  "https://raw.githubusercontent.com/amaktraher/amg-crm-updates/main/releases/amg-crm-0.10.37.zip",
-    "sha256":  "e7d2a784ed0d9dee3b4d6272cbebe3521a685ec4e1aa3e9d2ab3d67518a5b9cb",
-    "size":  1168863
+    "version":  "0.10.38",
+    "publishedAt":  "2026-12-12T18:31:52+03:00",
+    "notes":  "Шаблоны ответов для Авито",
+    "file":  "https://raw.githubusercontent.com/amaktraher/amg-crm-updates/main/releases/amg-crm-0.10.38.zip",
+    "sha256":  "6e19480ca8658fbe6a3a7b27fdb9b3eb2a23d5d65a66956eb6bfd1f367b45bcf",
+    "size":  1169830
 }
