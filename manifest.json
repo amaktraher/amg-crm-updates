@@ -1,8 +1,8 @@
 {
-    "version":  "0.10.39",
-    "publishedAt":  "2026-12-17T13:55:08+03:00",
-    "notes":  "Ярлык AMG-CRM не удаляется, обновление не оставляет без exe",
-    "file":  "https://raw.githubusercontent.com/amaktraher/amg-crm-updates/main/releases/amg-crm-0.10.39.zip",
-    "sha256":  "a0f1b2566204b5e1f873b8a19963d7639b5af9ae13c299eb56c216fa98a28e40",
-    "size":  1170031
+    "version":  "0.10.40",
+    "publishedAt":  "2026-12-17T16:07:17+03:00",
+    "notes":  "Любой статус возвращается в работу при новом сообщении клиента",
+    "file":  "https://raw.githubusercontent.com/amaktraher/amg-crm-updates/main/releases/amg-crm-0.10.40.zip",
+    "sha256":  "89e4da2610006523111657cc89fd2464db3aef98de66f4079cb97dc60ff977aa",
+    "size":  1170091
 }
